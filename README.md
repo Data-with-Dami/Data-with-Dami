@@ -1,4 +1,4 @@
-# Hi, I'm Damilola Ajibade 👋
+# Hi, I'm Damilola Ajibade, an OpenBright Scholar 👋
 
 🎓 MSc Data Science student at the University of Wolverhampton (Expected Sept. 2026)  
 📊 Passionate about turning data into decisions — from road safety to cancer survival  
